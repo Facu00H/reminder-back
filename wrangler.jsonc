@@ -1,0 +1,22 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "reminder-backend",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-11-25",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "reminder-db",
+			"database_id": "a5f85f23-8231-47e4-b460-4d5cdb978875"
+		}
+	],
+	"triggers": {
+		"crons": ["0 12 * * *"]
+	},
+	"vars": {
+		"JWT_SECRET": "dev-secret-key",
+		"FIREBASE_PROJECT_ID": "your-project-id",
+		"FIREBASE_CLIENT_EMAIL": "your-client-email",
+		"FIREBASE_PRIVATE_KEY": "your-private-key"
+	}
+}
